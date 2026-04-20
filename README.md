@@ -3,7 +3,8 @@
 ## Overview
 This project is my first hands-on work with image annotation and dataset preparation.
 
-I annotated around 300 images using Label Studio and then converted the exported data into a clean format that can be used for training a machine learning model.
+I annotated around 300 images using Label Studio and then converted the exported data into a clean format that can be used for training a machine learning model. 
+Note: The full image dataset is not included in this repository due to size limitations.
 
 ---
 
